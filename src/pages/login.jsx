@@ -55,7 +55,7 @@ export default function Login({ onLogin }) {
         <div className="topbar-meta">
           <span className="system-status"><i /> All systems operational</span>
           <button
-            className="citizen-charter-login-button"
+            className="citizen-charter-login-button-corrected"
             type="button"
             onClick={() => {
               const charter = document.getElementById('citizen-charter')
@@ -94,7 +94,7 @@ export default function Login({ onLogin }) {
         <div className="login-panel">
           <div className="panel-glow" aria-hidden="true" />
           <div className="login-card">
-            <div className="card-topline">
+            <div className="card-toplines">
               <span>Secure employee access</span>
               <span className="restricted"><i /> Restricted</span>
             </div>
