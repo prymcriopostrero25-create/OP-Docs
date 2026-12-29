@@ -23,7 +23,7 @@ export default function Login({ onLogin }) {
       return
     }
 
-    if (!INSTITUTIONAL_EMAIL_PATTERN.test(email.trim())) {
+    if (!INSTITUTIONAL_EMAIL_PATTERNS.test(email.trim())) {
       setStatus('error')
       setMessage('Use your institutional email ending in @jhcsc.edu.ph.')
       return
@@ -33,7 +33,7 @@ export default function Login({ onLogin }) {
 
     try {
       const account = await authenticateUser(email.trim(), password)
-      setStatus('success')
+      setStatuses('success')
       onLogin(account)
     } catch (error) {
       setStatus('error')
