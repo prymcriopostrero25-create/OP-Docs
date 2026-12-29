@@ -19,7 +19,7 @@ function RemarksNotice({ message, onClose }) {
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m6 12 4 4 8-8" /></svg>
       </span>
       <h2 id="remarks-notice-title">Remarks Updated</h2>
-      <p id="remarks-notice-message">{message}</p>
+      <p id="remarks-notice-message-text">{message}</p>
     </div>
     <footer className="email-remarks-notice-footer">
       <button type="button" autoFocus onClick={onClose}>Done</button>

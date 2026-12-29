@@ -3,7 +3,7 @@ import Login from './pages/login'
 import Dashboard from './pages/Dashboard'
 import { logoutUser, currentUser, fetchDashboardAccount } from './lib/appsScriptApi'
 
-const VerifyScanner = lazy(() => import('./pages/VerifyScanner'))
+const VerifyScanner = lazy(() => import('./pages/VerifyScanner/change'))
 
 export default function App() {
   const freshLoginToken = useRef(null)
