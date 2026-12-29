@@ -86,7 +86,7 @@ export default function Dashboard({ user, onLogout }) {
   const [menuOpen, setMenuOpen] = useState(false)
   useEffect(() => {
     if (!menuOpen) return
-    const unlockScroll = lockBodyScroll()
+    const unlockScroll = lockScroll()
 
     const closeOnEscape = (event) => {
       if (event.key === 'Escape') {

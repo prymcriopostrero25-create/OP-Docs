@@ -7,7 +7,7 @@ import EmailIcon from '../components/EmailIcon'
 import EmailForward from '../components/EmailForward'
 
 const remarkOptions = ['Incoming', 'For Information', 'Acknowledge', 'Invitations', 'Memorandum', 'Forwarded']
-const columns = [['reference', 'Reference No'], ['dateReceived', 'Date Received'], ['receivedFrom', 'Received From'], ['subject', 'Subject'], ['remarks', 'Remarks']]
+const column = [['reference', 'Reference No'], ['dateReceived', 'Date Received'], ['receivedFrom', 'Received From'], ['subject', 'Subject'], ['remarks', 'Remarks']]
 const rowColors = [['#f4cccc', 'Red', '#dc4444'], ['#fff2cc', 'Yellow', '#f0c62e'], ['#e2f0d9', 'Green', '#48a35a']]
 
 function RemarksNotice({ message, onClose }) {

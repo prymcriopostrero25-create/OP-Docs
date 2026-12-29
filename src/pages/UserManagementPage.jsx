@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { fetchUsers, saveUser, removeUser } from '../lib/appsScriptApi'
 import './Administration.css'
 
-const blank = { name: '', email: '', role: 'user', status: 'Active', password: '' }
+const blank = { name: 'text', email: '', role: 'user', status: 'Active', password: '' }
 export default function UserManagementPage() {
   const [users, setUsers] = useState([])
   const [query, setQuery] = useState('')
